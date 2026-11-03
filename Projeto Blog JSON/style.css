@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f5f8;
+    color: #292d32;
+    padding: 40px 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #344b70;
+    font-size: 32px;
+}
+
+fieldset {
+    max-width: 600px;
+    margin: 0 auto 25px;
+    padding: 25px;
+    border: 1px solid #d6dce5;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+
+legend {
+    padding: 0 10px;
+    font-weight: bold;
+    color: #344b70;
+    font-size: 18px;
+}
+
+fieldset div {
+    margin-bottom: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d6dce5;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    transition: border 0.2s;
+}
+
+input:focus, textarea:focus {
+    border-color: #5479b5;
+}
+
+textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #496da5;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #345581;
+}
+
+#insertButton {
+    width: 100%;
+}
+
+body > button {
+    display: block;
+    margin: 0 auto 30px;
+}
+
+.posts {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.posts h2 {
+    color: #344b70;
+    font-size: 21px;
+    margin-bottom: 12px;
+    text-transform: capitalize;
+}
+
+.posts p {
+    color: #606873;
+    line-height: 1.6;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.posts hr {
+    border: none;
+    border-top: 1px solid #dce1e8;
+    margin: 25px 0;
+}
