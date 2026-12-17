@@ -10,9 +10,7 @@ Mini blog desenvolvido com HTML, CSS e JavaScript, utilizando a API JSONPlacehol
 - Tratamento de erros nas requisições.
 - Interface estilizada com CSS.
 
-<img width="739" height="508" alt="image" src="https://github.com/user-attachments/assets/a974c880-7ca0-44a1-8d55-95f4e98f7038" />
-<img width="804" height="542" alt="image" src="https://github.com/user-attachments/assets/aecc47ca-074d-439d-a63e-e41886c0b53e" />
-
+<img width="470" height="408" alt="image" src="https://github.com/user-attachments/assets/a974c880-7ca0-44a1-8d55-95f4e98f7038" />
 
 ## Tecnologias utilizadas
 
